@@ -1,0 +1,11 @@
+Task Name,Description,Priority,Status,Module,Feature,Assignee,Due Date,Start Date,Estimated Hours,Sprint,Tags,Risk
+Setup authentication module,Implement JWT login and refresh tokens,high,New,Auth,Login,rajesh@upttracker.com,2026-08-01,2026-07-21,8,Sprint 1,"security;auth",low
+Design dashboard charts,Status and priority charts on dashboard,medium,Assigned,Dashboard,Charts,priya@upttracker.com,2026-08-05,2026-07-22,12,Sprint 1,"ui;analytics",none
+CSV column mapping UI,Allow mapping any CSV columns before import,high,In Progress,CSV,Import,rajesh@upttracker.com,2026-08-10,2026-07-23,16,Sprint 1,"csv;import",medium
+Task bulk assign,Support bulk assign edit and delete,medium,New,Tasks,Bulk Ops,amit@upttracker.com,2026-08-15,2026-07-24,10,Sprint 2,"tasks",none
+Email notifications,Send email on assignment and mentions,low,New,Notifications,Email,priya@upttracker.com,2026-08-20,2026-07-25,20,Sprint 2,"email",low
+Audit log viewer,UI to browse audit trail,medium,New,Audit,Viewer,amit@upttracker.com,2026-08-12,2026-07-26,6,Sprint 2,"audit",none
+Project isolation,Ensure users and tasks are per-project,critical,New,Projects,Multi-tenancy,rajesh@upttracker.com,2026-08-08,2026-07-21,24,Sprint 1,"architecture",high
+Export reports PDF,Export task reports to PDF Excel CSV,medium,New,Reports,Export,priya@upttracker.com,2026-08-18,2026-07-28,8,Sprint 2,"reports",none
+User profile settings,Allow users to update profile and password,medium,Assigned,Users,Profile,amit@upttracker.com,2026-08-22,2026-07-29,6,Sprint 2,"profile",none
+Kanban board view,Board view grouped by workflow status,high,New,Tasks,Board,rajesh@upttracker.com,2026-08-25,2026-07-30,14,Sprint 2,"ui;kanban",low

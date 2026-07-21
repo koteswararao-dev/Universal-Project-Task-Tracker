@@ -1,0 +1,13 @@
+{
+  "name": "universal-project-task-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Universal Project Task Tracker — Enterprise multi-project task management",
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install --prefix frontend",
+    "dev:backend": "npm run dev --prefix backend",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "docker:up": "docker compose up --build",
+    "docker:down": "docker compose down"
+  }
+}
